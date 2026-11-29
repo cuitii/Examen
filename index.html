@@ -1,19 +1,116 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <script src="https://cdn.jsdelivr.net/npm/p5@2.3.4/lib/p5.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/p5.sound@0.4.2/dist/p5.sound.min.js"></script>
-    
-    
-    
-    <link rel="stylesheet" type="text/css" href="style.css">
-    <meta charset="utf-8" />
 
-  </head>
-  <body>
-    <main>
-    </main>
-    <script src="fuentes.js"></script>
-    <script src="sketch.js"></script>
-  </body>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ExploraTEC | Referencias visuales</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.3/p5.min.js"></script>
+  <script src="fuentes.js"></script>
+  <script src="sketch.js"></script>
+</head>
+<body>
+  <main class="pagina">
+    <header class="cabecera">
+      <div class="logo">ExploraTEC <span>UDD</span></div>
+      <span class="etiqueta">CUADERNO DE REFERENCIAS</span>
+    </header>
+
+    <section class="intro">
+      <p class="subtitulo">INSPIRACIÓN PARA DISEÑAR</p>
+      <h1>Encuentra el punto <span>de partida.</span></h1>
+      <p>Busca imágenes sobre un tema, explora colores de obras de arte y combina ambas referencias para comenzar a diseñar.</p>
+    </section>
+
+    <section class="buscador">
+      <label for="tema">¿SOBRE QUÉ VAS A DISEÑAR?</label>
+      <div class="controles">
+        <input id="tema" type="text" value="Inteligencia artificial" placeholder="Escribe un tema">
+        <select id="formato" aria-label="Formato">
+          <option value="post">Post vertical · 4:5</option>
+          <option value="carrusel">Carrusel · 1:1</option>
+          <option value="reel">Reel · 9:16</option>
+          <option value="afiche">Afiche · A4</option>
+          <option value="presentacion">Presentación · 16:9</option>
+        </select>
+        <button id="buscar">BUSCAR INSPIRACIÓN</button>
+      </div>
+      <div class="temas">
+        <span>Temas frecuentes:</span>
+        <button class="tema-rapido" data-tema="Inteligencia artificial">Inteligencia artificial</button>
+        <button class="tema-rapido" data-tema="Diseño de experiencias">Diseño de experiencias</button>
+        <button class="tema-rapido" data-tema="Proyectos estudiantiles">Proyectos estudiantiles</button>
+      </div>
+    </section>
+
+    <section class="resumen">
+      <div>
+        <p class="subtitulo">INDICADOR CRUZADO</p>
+        <h2>Combinaciones para inspirarse</h2>
+        <p>Un par combina <strong>una imagen visible del tema de Commons</strong> con
+          <strong>un color de una obra de Chicago</strong>. Son posibilidades de inspiración, no diseños terminados.</p>
+        <p id="detalle-cruce" class="nota">Esperando datos de las dos fuentes.</p>
+      </div>
+      <div id="grafico"></div>
+    </section>
+
+    <section class="paleta-seccion">
+      <div>
+        <p class="subtitulo">IDENTIDAD + REFERENCIAS</p>
+        <h2>Paleta de inspiración</h2>
+        <p id="nota-paleta" class="nota">Colores de ExploraTEC y colores predominantes entregados por Chicago.</p>
+      </div>
+      <div id="paleta" class="paleta"></div>
+    </section>
+
+    <section class="galerias">
+      <div class="titulo-fuente">
+        <div>
+          <p class="subtitulo">01 · CONTENIDO DEL TEMA</p>
+          <h2>Wikimedia Commons</h2>
+        </div>
+        <span id="estado-commons" class="estado">sin datos</span>
+      </div>
+      <p id="detalle-commons" class="nota">Fotografías e ilustraciones del tema elegido.</p>
+      <div id="lista-commons" class="tarjetas"></div>
+
+      <div class="titulo-fuente segunda">
+        <div>
+          <p class="subtitulo">02 · COLORES Y COMPOSICIÓN</p>
+          <h2>Art Institute of Chicago</h2>
+        </div>
+        <span id="estado-chicago" class="estado">sin datos</span>
+      </div>
+      <p id="detalle-chicago" class="nota">Las obras aportan colores. Si su servidor bloquea fotografías, verás una muestra de color y un enlace al original.</p>
+      <div id="lista-chicago" class="tarjetas"></div>
+    </section>
+
+    <div class="mas-ideas">
+      <button id="mas">MÁS REFERENCIAS</button>
+      <p id="mensaje" class="nota" role="status"></p>
+    </div>
+
+    <section class="externos">
+      <p class="subtitulo">OTRAS IDEAS PARA EL DISEÑO</p>
+      <p>Pinterest es una búsqueda externa complementaria; no cuenta como una de las dos fuentes del dashboard.</p>
+      <a id="pinterest" href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer">Continuar en Pinterest ↗</a>
+    </section>
+
+    <details class="pruebas">
+      <summary>Pruebas para la defensa</summary>
+      <p>Los datos de prueba se identifican como simulados. Puedes provocar la caída de una fuente.</p>
+      <button id="simular">Simular ambas</button>
+      <button id="fallar-commons">Fallar Commons</button>
+      <button id="fallar-chicago">Fallar Chicago</button>
+      <button id="restaurar">Volver a datos reales</button>
+    </details>
+
+    <footer>
+      Las imágenes son referencias, no diseños listos para copiar.
+      Antes de reutilizarlas, revisa sus derechos y créditos.
+      Actualización automática: cada 30 minutos.
+    </footer>
+  </main>
+</body>
 </html>
