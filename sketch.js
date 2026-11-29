@@ -6,7 +6,7 @@
   de interdisciplina de ExploraTEC.
 
   Decisión: elegir imágenes y colores para comenzar
-  una publicación.
+  una publicación
 
   Fuentes:
   1. Wikimedia Commons: imágenes del tema.
