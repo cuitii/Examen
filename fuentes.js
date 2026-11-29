@@ -32,6 +32,7 @@ function crearFuente(nombre, tipo) {
     pendientes: 0,   // cuántas faltan por llegar
   };
 }
+
 let commons = crearFuente("Wikimedia Commons", "Fotografías, ilustraciones y diseños");
 let met = crearFuente("The Met Collection", "Obras de arte · composición y color");
 
