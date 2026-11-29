@@ -10,7 +10,7 @@
 
   Fuentes:
   1. Wikimedia Commons: imágenes del tema.
-  2. Art Institute of Chicago: colores de obras de arte.
+  2. Art Institute of Chicago: colores de obras de arte
 
   Indicador cruzado:
   Pares posibles = menor cantidad entre imágenes visibles
