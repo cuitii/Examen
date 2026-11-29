@@ -5,7 +5,7 @@
 //   leerCommons(d) / leerMet(o)   leen la respuesta y devuelven valores limpios
 //                                 (leerMet devuelve null si la obra no trae imagen)
 
-// ===== UNA VARIABLE POR FUENTE: "real" | "simulado" | "caido" =====
+// ===== UNA VARIABLE POR FUENTE: "real" | "simulado" | "caido" 
 let MODO_COMMONS = "real";
 let MODO_MET = "real";
 
